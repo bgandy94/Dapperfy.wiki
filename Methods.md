@@ -8,10 +8,9 @@ This method takes in an ID (the primary key value), the table name, and the actu
 ***
 # `Getall()`- 3 overloads
 ## Overload 1: 
-#### `params: obj (T) where T : Type`
 #### `returns: a query string`
 This method accepts an object of type T where T must be a Type. It takes this Type's name and assumes the associated table is the pluralized version of the type. For example, if you have a `Person` class, this method will generate a `SELECT` query from the Persons table.
-#### `usage: con.Query<Customer>(Dapperfy.GetAll(typeof(Customer)));`   
+#### `usage: con.Query<Customer>(Dapperfy<Customer>.GetAll());`   
 ## Overload 2:
 #### `params: tableName (string)`
 #### `returns: a query string`
